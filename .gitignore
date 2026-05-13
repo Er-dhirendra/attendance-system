@@ -1,7 +1,29 @@
-./bloop
-./bsp
-./github
-./metals
-/project/project
-/project/target
-/target
+# ── Scala / SBT ─────────────────────────────────────────
+target/
+project/target/
+project/project/
+
+# ── IDE ──────────────────────────────────────────────────
+.idea/
+.idea_modules/
+*.iml
+.vscode/
+.metals/
+.bsp/
+.scala-build/
+
+# ── OS ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Docker ───────────────────────────────────────────────
+.env
+.env.local
+
+# ── Runtime ──────────────────────────────────────────────
+*.class
+*.jar
